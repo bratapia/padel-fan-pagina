@@ -11,7 +11,11 @@ h1 { font-weight: 900; font-style: italic; font-size: clamp(2.75rem, 12.4vw, 4.2
 .uitleg { margin: 1.375rem auto 0; max-width: 28rem; font-size: 1.1875rem; line-height: 1.45; font-weight: 500 }
 .binnenkort { display: inline-block; margin-top: 1.75rem; padding-top: 1rem; border-top: .1875rem solid #ffd21a; font-weight: 800; font-size: 1.1875rem }
 .toestel { width: min(19rem, 78vw) }
-video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: #0b1838; border: .5rem solid #0a0e1a; border-radius: 2.5rem; box-shadow: 0 0 0 .0625rem rgba(255, 255, 255, .22), 0 1.5rem 4rem rgba(0, 0, 0, .55); object-fit: cover }
+.rand { padding: .5rem; background: #0a0e1a; border-radius: 2.5rem; box-shadow: 0 0 0 .0625rem rgba(255, 255, 255, .22), 0 1.5rem 4rem rgba(0, 0, 0, .55) }
+video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: #0b1838; border-radius: 2rem; object-fit: contain }
+/* Volledig scherm: de hele video in zijn eigen staande verhouding, met zwart ernaast. */
+video:fullscreen { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; background: #000; object-fit: contain }
+video:-webkit-full-screen { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; background: #000; object-fit: contain }
 video:focus-visible { outline: .1875rem solid #ffd21a; outline-offset: .25rem }
 figcaption { margin-top: .875rem; font-weight: 700; font-size: 1.0625rem }
 @media (min-width: 60rem) and (max-aspect-ratio: 1/1) {
