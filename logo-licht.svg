@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 914 168" width="914" height="168" role="img" aria-label="Padel.fan, earn your level">
+<g transform="translate(43.9 4) skewX(-14)">
+<path transform="translate(0 0)" fill="#fafafc" fill-rule="evenodd" d="M0 0H64C86 0 100 13 100 33C100 53 86 66 64 66H26V100H0Z M26 22H61C70 22 74 27 74 33C74 39 70 44 61 44H26Z"/>
+<path transform="translate(106 0)" fill="#fafafc" fill-rule="evenodd" d="M0 100L44 0H68L112 100H85L78 81H33.35L25.53 100Z M42 60H70L56 26Z M33.35 81L42 60H51L42.35 81Z"/>
+<path transform="translate(224 0)" fill="#fafafc" fill-rule="evenodd" d="M0 0H56C86 0 106 20 106 50C106 80 86 100 56 100H0Z M26 22H54C70 22 80 33 80 50C80 67 70 78 54 78H26Z"/>
+<path transform="translate(336 0)" fill="#fafafc" fill-rule="evenodd" d="M0 0H84V22H26V39H76V61H26V78H84V100H0Z"/>
+<path transform="translate(426 0)" fill="#fafafc" fill-rule="evenodd" d="M0 0H26V78H78V100H0Z"/>
+<path transform="translate(514 0)" fill="#fafafc" fill-rule="evenodd" d="M15 70A15 15 0 1 1 15 100A15 15 0 1 1 15 70Z"/>
+<path transform="translate(554 0)" fill="#fad500" fill-rule="evenodd" d="M0 0H84V22H26V40H76V62H26V100H0Z"/>
+<path transform="translate(644 0)" fill="#fad500" fill-rule="evenodd" d="M0 100L44 0H68L112 100H85L78 81H33.35L25.53 100Z M42 60H70L56 26Z M33.35 81L42 60H51L42.35 81Z"/>
+<path transform="translate(762 0)" fill="#fad500" fill-rule="evenodd" d="M0 100V0H28L78 60V0H104V100H76L26 40V100Z"/>
+<g transform="translate(0 130)" fill="#fafafc">
+<text x="0" y="30" font-family="Arial, Verdana, Helvetica, sans-serif" font-size="41.9" font-weight="700" textLength="745" lengthAdjust="spacing">EARN YOUR LEVEL</text>
+</g>
+</g>
+</svg>
